@@ -20,6 +20,7 @@ import CompanyCalendar from './pages/CompanyCalendar';
 import ProtectedRoute from './components/ProtectedRoute';
 import Attendance from './pages/Attendance';
 import LeaveManagement from './pages/LeaveManagement';
+import Attendancedaily from './pages/Attendancedaily';
 
 function App() {
   return (
@@ -50,6 +51,7 @@ function App() {
             <Route path="company-calendar" element={<CompanyCalendar />} />
              <Route path="leave-management" element={<LeaveManagement />} />
               <Route path="attendance" element={<Attendance />} />
+              <Route path="attendancedaily" element={<Attendancedaily />} />
           </Route>
 
           <Route path="*" element={<Navigate to="/" replace />} />
